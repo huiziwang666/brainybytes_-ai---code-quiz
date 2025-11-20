@@ -2,9 +2,9 @@ import { GoogleGenAI, Type, Modality } from "@google/genai";
 import { Question, Topic, CustomContent } from "../types";
 
 const getClient = () => {
-  const apiKey = process.env.API_KEY;
+  const apiKey = import.meta.env.VITE_API_KEY;
   if (!apiKey) {
-    throw new Error("API_KEY not found in environment");
+    throw new Error("API_KEY_MISSING");
   }
   return new GoogleGenAI({ apiKey });
 };

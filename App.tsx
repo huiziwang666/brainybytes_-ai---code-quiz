@@ -25,7 +25,7 @@ const ApiKeyOverlay = () => {
 const App: React.FC = () => {
   const [selectedTopic, setSelectedTopic] = useState<Topic | null>(null);
   const [customContent, setCustomContent] = useState<CustomContent | undefined>(undefined);
-  const apiKey = process.env.API_KEY;
+  const apiKey = import.meta.env.VITE_API_KEY;
 
   if (!apiKey) {
     return <ApiKeyOverlay />;
