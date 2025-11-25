@@ -130,11 +130,11 @@ const MainMenu: React.FC<MainMenuProps> = ({ onSelectTopic }) => {
       {/* Main Title Section */}
       <div className="relative mb-16 text-center z-20">
          <div className="relative inline-block">
-            <h1 className="text-7xl md:text-9xl font-bold text-[#b6b6b6] drop-shadow-[6px_6px_0_#3f3f3f] tracking-tighter transform -skew-x-6">
-              BRAINY
+            <h1 className="text-6xl md:text-8xl font-bold text-[#b6b6b6] drop-shadow-[6px_6px_0_#3f3f3f] tracking-tighter transform -skew-x-6">
+              AInfinite
             </h1>
-            <h1 className="text-7xl md:text-9xl font-bold text-[#b6b6b6] drop-shadow-[6px_6px_0_#3f3f3f] tracking-tighter transform -skew-x-6 -mt-4 md:-mt-8 ml-12">
-              BLOCKS
+            <h1 className="text-5xl md:text-7xl font-bold text-[#b6b6b6] drop-shadow-[6px_6px_0_#3f3f3f] tracking-tighter transform -skew-x-6 -mt-4 md:-mt-8 ml-12">
+              Blocky Portal
             </h1>
             
             {/* Yellow Splash Text */}
